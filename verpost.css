@@ -1,0 +1,147 @@
+.post-view-screen {
+  height: 100%;
+  background: var(--bg-color);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.post-view-scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 110px;
+  background: var(--bg-color);
+}
+
+.post-view-hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 0 0 10px 10px;
+  flex-shrink: 0;
+}
+
+.post-view-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.post-view-back {
+  position: absolute;
+  left: 18px;
+  top: 22px;
+}
+
+.post-view-top-actions {
+  position: absolute;
+  right: 18px;
+  top: 22px;
+  display: flex;
+  gap: 12px;
+}
+
+.post-view-content {
+  padding: 18px 12px 28px;
+  background: var(--bg-color);
+}
+
+.post-view-stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.post-view-count {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #222;
+  font-size: 16px;
+  font-weight: 700;
+  padding-left: 12px;
+}
+
+.post-view-count i {
+  font-size: 26px;
+  font-weight: 900;
+  -webkit-text-stroke: 0.8px currentColor;
+}
+
+.post-stats-btn {
+  min-width: 230px;
+  height: 52px;
+  border-radius: 16px;
+  border: 2px solid #d1d1d1;
+  background: #efefef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 800;
+  color: #222;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14);
+}
+
+.post-stats-btn i {
+  font-size: 24px;
+  font-weight: 900;
+  -webkit-text-stroke: 0.8px currentColor;
+}
+
+.post-view-divider {
+  border: none;
+  border-top: 1px solid #cfc6cf;
+  margin: 20px 0;
+}
+
+.post-view-title {
+  margin: 0 0 34px;
+  color: #222;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.post-author-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.post-author-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.post-author-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #d4d4d4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.post-author-avatar i {
+  font-size: 44px;
+  color: var(--main-color);
+  font-weight: 900;
+  -webkit-text-stroke: 0.8px currentColor;
+}
+
+.post-author-name {
+  color: #222;
+  font-size: 18px;
+  font-weight: 500;
+}
+

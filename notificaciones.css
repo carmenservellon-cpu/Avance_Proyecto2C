@@ -1,0 +1,36 @@
+.notif-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: var(--surface-soft);
+  border-radius: var(--radius-lg);
+  margin-bottom: 12px;
+}
+
+.notif-card--large {
+  background: var(--surface-color);
+  box-shadow: var(--shadow-md);
+  padding: 18px;
+}
+
+.notif-card i {
+  color: var(--main-color);
+  font-size: 20px;
+  min-width: 20px;
+}
+
+.notif-card p {
+  margin: 0;
+  font-size: var(--font-size-md);
+  color: var(--text-color);
+  font-weight: var(--font-weight-medium);
+}
+
+.notif-time {
+  display: block;
+  margin-top: 6px;
+  font-size: var(--font-size-xs);
+  color: #999;
+  font-weight: var(--font-weight-semibold);
+}
